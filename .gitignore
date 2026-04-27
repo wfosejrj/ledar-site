@@ -1,23 +1,64 @@
-### AL ###
-#Template for AL projects for Dynamics 365 Business Central
-#launch.json folder
-.vscode/
-#Cache folder
-.alcache/
-#Symbols folder
-.alpackages/
-#Snapshots folder
-.snapshots/
-#Testing Output folder
-.output/
-#Extension App-file
-*.app
-#Rapid Application Development File
-rad.json
-#Translation Base-file
-*.g.xlf
-#License-files
-*.bclicense
-*.flf
-#Test results file
-TestResults.xml
+<!DOCTYPE html><html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Ledar Security</title><style>
+body{
+    margin:0;
+    background:black;
+    color:#00ff00;
+    font-family:monospace;
+    text-align:center;
+    overflow:hidden;
+}
+
+h1{
+    margin-top:100px;
+    font-size:35px;
+}
+
+#msg{
+    margin-top:20px;
+    font-size:22px;
+}
+
+#final{
+    display:none;
+    color:white;
+}
+
+</style></head><body><h1>⚠️ Ledar Security</h1>
+<div id="msg">جاري اختراق جهازك...</div><div id="final">
+    <h1>😂 مقلب يا بطل!</h1>
+    <p>تم اختراقك بواسطة ليدار 😎🔥</p>
+</div><script>
+
+// اهتزاز الشاشة
+setInterval(()=>{
+    document.body.style.marginLeft = Math.random()*10 + "px";
+},100);
+
+// الرسائل
+let messages = [
+"جاري الوصول للصور...",
+"جاري نسخ جهات الاتصال...",
+"تم اختراق الواتساب...",
+"جاري تحميل الملفات...",
+"تم الوصول الكامل للجهاز..."
+];
+
+let i = 0;
+
+let interval = setInterval(()=>{
+    if(i < messages.length){
+        document.getElementById("msg").innerText = messages[i];
+        i++;
+    }else{
+        clearInterval(interval);
+        document.getElementById("msg").style.display="none";
+        document.getElementById("final").style.display="block";
+        document.body.style.background="#111";
+    }
+},1500);
+
+</script></body>
+</html>
